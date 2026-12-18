@@ -1,61 +1,61 @@
-# Projeto de Transmissão de Mensagens 📨
+# Message Transmission Project 📨
 
-## Descrição:
-Este projeto simula uma transmissão de mensagens entre um transmissor e um receptor através de diferentes camadas de comunicação.
+## Description
+This project simulates message transmission between a transmitter and a receiver across different communication layers.
 
-## Estrutura do Projeto:
+## Project Structure
 
 ### 1. main.py
-Este é o ponto de entrada do programa. Aqui, definimos as constantes que serão utilizadas em todo o programa e chamamos a função `aplicacaoTransmissora` para iniciar a transmissão.
+The entry point of the program. Here, we define the constants used throughout the program and call `aplicacaoTransmissora` to start the transmission.
 
 ### 2. transmissor.py
-Este módulo define as funções e camadas responsáveis pela transmissão da mensagem. A mensagem é capturada, convertida em bits, passa por um controle de erros e, por fim, é enviada através de um meio de comunicação.
+Defines the functions and layers responsible for transmitting the message. The message is captured, converted into bits, passes through error control, and is finally sent over a communication medium.
 
 ### 3. meiodecomunicacao.py
-Este módulo simula o meio de comunicação. É aqui que os bits podem ser corrompidos de acordo com uma probabilidade definida. Após isso, os bits são passados para a camada física do receptor.
+Simulates the communication medium. Bits may be corrupted here according to a defined probability. Afterward, the bits are passed to the receiver's physical layer.
 
 ### 4. receptor.py
-O receptor é responsável por receber a mensagem, verificar possíveis erros através do controle de erros definido e, em seguida, traduzir os bits recebidos de volta para a mensagem original.
+The receiver is responsible for receiving the message, checking for possible errors using the configured error control, and then decoding the received bits back into the original message.
 
 ### 5. utils.py
-Aqui estão definidas várias funções auxiliares e constantes usadas em todo o programa. Este módulo também contém funções para calcular e verificar o erro na transmissão.
+Defines helper functions and constants used throughout the program. This module also contains functions to compute and verify transmission errors.
 
-## Instalando as Dependências
+## Installing Dependencies
 
-O projeto possui um arquivo chamado `requirements.txt` que lista todas as bibliotecas necessárias para rodar o projeto. Para instalar essas bibliotecas, siga os passos abaixo:
+The project includes a `requirements.txt` file listing all libraries needed to run the project. To install these dependencies, follow the steps below:
 
-1. Certifique-se de ter o Python instalado em sua máquina. Se ainda não tiver, você pode baixá-lo [aqui](https://www.python.org/downloads/).
+1. Make sure Python is installed on your machine. If not, you can download it [here](https://www.python.org/downloads/).
 
-2. É recomendável criar um ambiente virtual para o projeto. Isso evitará conflitos entre versões de bibliotecas usadas em diferentes projetos. Para criar e ativar um ambiente virtual:
+2. Creating a virtual environment for the project is recommended to avoid version conflicts across projects. To create and activate a virtual environment:
 
-   - No Windows:
+   - On Windows:
      ```bash
-     python -m venv nome_do_ambiente
-     nome_do_ambiente\Scripts\activate
+     python -m venv env_name
+     env_name\Scripts\activate
      ```
 
-   - No MacOS/Linux:
+   - On macOS/Linux:
      ```bash
-     python3 -m venv nome_do_ambiente
-     source nome_do_ambiente/bin/activate
+     python3 -m venv env_name
+     source env_name/bin/activate
      ```
 
-3. Com o ambiente virtual ativado (ou não, caso opte por não criar um), navegue até a pasta do projeto e instale as bibliotecas listadas no `requirements.txt` utilizando o seguinte comando:
+3. With the virtual environment activated (or skipping this step if preferred), navigate to the project folder and install the libraries listed in `requirements.txt`:
 
    ```bash
    pip install -r requirements.txt
    ```
 
-Pronto! Agora você já tem todas as dependências instaladas e pode executar o projeto corretamente.
+You now have all dependencies installed and can run the project.
 
-## Como usar:
+## How to Use
 
-1. Defina as constantes no arquivo `utils.py` conforme necessário.
-2. Execute o arquivo `main.py`.
-3. Digite a mensagem que deseja transmitir.
-4. Acompanhe o processo de transmissão e recepção da mensagem através das saídas no console.
+1. Configure the constants in `utils.py` as needed.
+2. Run `main.py`.
+3. Enter the message you want to transmit.
+4. Follow the transmission and reception process through the console output.
 
-## Autores:
+## Authors
 
 - Beatriz Cardoso de Oliveira
 - Heitor Tanoue de Mello - 12547260
